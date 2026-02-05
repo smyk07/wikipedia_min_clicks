@@ -1,0 +1,4 @@
+[package]
+name = "wikipedia_min_clicks"
+version = "0.1.0"
+edition = "2024"
